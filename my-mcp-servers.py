@@ -24,20 +24,20 @@ files_params = {
 }
 
 async def main():
-    # print("\n###  Fetch MCP server   ###\n") 
-    # async with MCPServerStdio(params=fetch_params, client_session_timeout_seconds=60) as fetch_server:
-    #     fetch_tools = await fetch_server.list_tools()
-    # print([item.description for item in fetch_tools])
+    print("\n###  Fetch MCP server   ###\n") 
+    async with MCPServerStdio(params=fetch_params, client_session_timeout_seconds=60) as fetch_server:
+        fetch_tools = await fetch_server.list_tools()
+    print([item.description for item in fetch_tools])
 
-    # print("\n###  Playwright MCP server   ###\n")  
-    # async with MCPServerStdio(params=playwright_params, client_session_timeout_seconds=60) as playwright_server:
-    #     playright_tools = await playwright_server.list_tools()
-    # print([item.description for item in playright_tools])
+    print("\n###  Playwright MCP server   ###\n")  
+    async with MCPServerStdio(params=playwright_params, client_session_timeout_seconds=60) as playwright_server:
+        playright_tools = await playwright_server.list_tools()
+    print([item.description for item in playright_tools])
 
-    # print("\n###  File System MCP server   ###\n")  
-    # async with MCPServerStdio(params=files_params, client_session_timeout_seconds=60) as filesystem_server:
-    #     filesystem_tools = await filesystem_server.list_tools()
-    # print([item.description for item in filesystem_tools])
+    print("\n###  File System MCP server   ###\n")  
+    async with MCPServerStdio(params=files_params, client_session_timeout_seconds=60) as filesystem_server:
+        filesystem_tools = await filesystem_server.list_tools()
+    print([item.description for item in filesystem_tools])
 
     instructions = """
         You browse the internet to accomplish your instructions.
