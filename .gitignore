@@ -6,8 +6,39 @@ dist/
 wheels/
 *.egg-info
 
-# Environments
+# Environment files and local secrets
 .env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.local
+*.secret
+*secret*
+*secrets*
+*credential*
+*credentials*
+*token*
+*.pem
+*.key
+*.crt
+*.cert
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+*.kubeconfig
+kubeconfig
+.aws/
+.azure/
+.gcloud/
+.netrc
+
+# Virtual environments
 .venv
 env/
 venv/
@@ -17,3 +48,6 @@ venv.bak/
 
 .playwright-mcp
 .playwright-mcp/
+
+# Development sandbox files
+sandbox/
